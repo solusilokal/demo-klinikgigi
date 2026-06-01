@@ -659,9 +659,7 @@ export default function App() {
             className="flex items-center gap-2 cursor-pointer group" 
             onClick={() => navigateTo('home')}
           >
-            <div className="w-10 h-10 bg-teal-600 rounded-xl flex items-center justify-center text-white shadow-md group-hover:bg-blue-950 transition-colors">
-              <Smile size={24} />
-            </div>
+            <img src="/favicon.svg" alt="Dental Channel Logo" className="w-10 h-10 object-contain transition-transform group-hover:scale-105" />
             <span className="text-xl font-extrabold text-blue-950 tracking-tight">Dental Channel</span>
           </div>
           
@@ -744,11 +742,9 @@ export default function App() {
             
             <div className="space-y-4 lg:col-span-2">
               <div className="flex items-center gap-2 mb-6">
-                <div className="w-10 h-10 bg-teal-600 rounded-xl flex items-center justify-center text-white">
-                  <Smile size={24} />
-                </div>
-                <span className="text-2xl font-extrabold text-white tracking-tight">Dental Channel</span>
-              </div>
+            <img src="/favicon.svg" alt="Dental Channel Logo" className="w-10 h-10 object-contain transition-transform group-hover:scale-105" />
+            <span className="text-xl font-extrabold text-white tracking-tight">Dental Channel</span>
+          </div>
               <p className="text-sm leading-relaxed text-blue-200/80 max-w-sm">
                 Klinik gigi premium yang memadukan keahlian klinis dengan kenyamanan pasien. Senyum sehat Anda adalah prioritas utama kami.
               </p>
